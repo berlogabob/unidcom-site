@@ -16,3 +16,5 @@ RAW_DATA/
 pixelframes/RAW_20261006/
 pixelframes/.pi-runs/
 pixelframes/resources/_gen/
+/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*.txt
+graphify-out/cache/

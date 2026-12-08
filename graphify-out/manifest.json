@@ -1,0 +1,1172 @@
+{
+  "data/generated/_meta.json": {
+    "mtime": 1789052272.0030434,
+    "seen": 1791292567.49196,
+    "ast_hash": "ffba4485d0d13f3038027864cd31416a",
+    "semantic_hash": ""
+  },
+  "data/generated/clusters.json": {
+    "mtime": 1786029575.7840643,
+    "seen": 1791292567.4919639,
+    "ast_hash": "2a0f839214a484c5d005e2cb61949477",
+    "semantic_hash": ""
+  },
+  "data/generated/labs.json": {
+    "mtime": 1786029575.7845106,
+    "seen": 1791292567.4919648,
+    "ast_hash": "5a61fd731d7b2c87f8281177e3ae0120",
+    "semantic_hash": ""
+  },
+  "data/generated/objectives.json": {
+    "mtime": 1786029575.7851596,
+    "seen": 1791292567.4919648,
+    "ast_hash": "be6c887577fd4b2d29d67b4b0b0603bc",
+    "semantic_hash": ""
+  },
+  "data/generated/people.json": {
+    "mtime": 1789052272.0035117,
+    "seen": 1791292567.491966,
+    "ast_hash": "868b8511611bfcbd48c6c1481e5dfdff",
+    "semantic_hash": ""
+  },
+  "data/generated/projects.json": {
+    "mtime": 1786029575.7816021,
+    "seen": 1791292567.491967,
+    "ast_hash": "ff058bc51f1280660256491b11e8f6f1",
+    "semantic_hash": ""
+  },
+  "data/generated/publications.json": {
+    "mtime": 1786029575.7834044,
+    "seen": 1791292567.491967,
+    "ast_hash": "067db76b9d92dcb6eca4e2c4d3ebb6a4",
+    "semantic_hash": ""
+  },
+  "data/wp_aliases.json": {
+    "mtime": 1786089026.6537583,
+    "seen": 1791292567.491967,
+    "ast_hash": "105506e2524894cedc00e5024c52d557",
+    "semantic_hash": ""
+  },
+  "pixelframes/data/generated/_meta.json": {
+    "mtime": 1786029553.790218,
+    "seen": 1791292567.491968,
+    "ast_hash": "91ba50ae1a89ccefbf4d0806c692aba8",
+    "semantic_hash": ""
+  },
+  "scripts/build_wp_aliases.py": {
+    "mtime": 1786089021.2541823,
+    "seen": 1791292567.491968,
+    "ast_hash": "542931d35b644f2b92d36e3d7c09e472",
+    "semantic_hash": ""
+  },
+  "scripts/deploy_pixelframes.sh": {
+    "mtime": 1786057065.8992949,
+    "seen": 1791292567.491969,
+    "ast_hash": "68134ccee1238f8c48212825ebd06326",
+    "semantic_hash": ""
+  },
+  "scripts/pyproject.toml": {
+    "mtime": 1785260784.6094491,
+    "seen": 1791292567.491969,
+    "ast_hash": "f92d7fc9c6e1ff4080a4760622616de2",
+    "semantic_hash": ""
+  },
+  "scripts/sync.py": {
+    "mtime": 1790696723.265443,
+    "seen": 1791292567.49197,
+    "ast_hash": "7edca4f96282efb5c9dd446f8f31b445",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/assets/js/filters.js": {
+    "mtime": 1785261421.7059093,
+    "seen": 1791292567.49197,
+    "ast_hash": "08af1aedfb79346297ff54802f1c6b5b",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/assets/js/nav.js": {
+    "mtime": 1785261864.1090176,
+    "seen": 1791292567.49197,
+    "ast_hash": "6088450ef61576e6b8c0d212ffabef4e",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deploy.yml": {
+    "mtime": 1786811592.1249166,
+    "seen": 1791292567.491971,
+    "ast_hash": "2d4f983efcdb77c07df2a192118d1c19",
+    "semantic_hash": ""
+  },
+  ".github/workflows/sync.yml": {
+    "mtime": 1786090563.3531055,
+    "seen": 1791292567.491971,
+    "ast_hash": "f9fd427da1e612bf045078b9c14dd21e",
+    "semantic_hash": ""
+  },
+  "DEMO.md": {
+    "mtime": 1786090659.6748104,
+    "seen": 1791292567.4919722,
+    "ast_hash": "59aaa0dde118851836a8f29d28b23bfa",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1786090659.67457,
+    "seen": 1791292567.4919722,
+    "ast_hash": "23e7b906c178f834cac9d3405affd38b",
+    "semantic_hash": ""
+  },
+  "archetypes/default.md": {
+    "mtime": 1785260262.5868108,
+    "seen": 1791292567.4919722,
+    "ast_hash": "3d39ef027babc74391e207d220de7904",
+    "semantic_hash": ""
+  },
+  "content/_index.md": {
+    "mtime": 1785261701.2022564,
+    "seen": 1791292567.4919732,
+    "ast_hash": "4db524c10c4ca542bae0090869042cc5",
+    "semantic_hash": ""
+  },
+  "content/about/_index.md": {
+    "mtime": 1785261701.2026536,
+    "seen": 1791292567.4919732,
+    "ast_hash": "92025baaa7a40ce11d7d58678ef816d6",
+    "semantic_hash": ""
+  },
+  "content/about/ethics.md": {
+    "mtime": 1785261701.2034628,
+    "seen": 1791292567.4919739,
+    "ast_hash": "d2416525db399078507514043f90b47b",
+    "semantic_hash": ""
+  },
+  "content/about/vision-and-mission.md": {
+    "mtime": 1785261701.2030547,
+    "seen": 1791292567.4919739,
+    "ast_hash": "a39b34f93e34fc08bc60a815297e1f8e",
+    "semantic_hash": ""
+  },
+  "content/contact.md": {
+    "mtime": 1785275324.7853487,
+    "seen": 1791292567.4919739,
+    "ast_hash": "3be379b2d09063f6736a690cb60a8399",
+    "semantic_hash": ""
+  },
+  "content/events/_index.md": {
+    "mtime": 1785262219.86114,
+    "seen": 1791292567.4919748,
+    "ast_hash": "bbd1649c5c9864b0f823916370b0c259",
+    "semantic_hash": ""
+  },
+  "content/events/congresso-escravaturas-de-ontem-e-de-hoje.md": {
+    "mtime": 1785277552.437807,
+    "seen": 1791292567.4919748,
+    "ast_hash": "62fe8d249da627a6251d6cbb9f74d959",
+    "semantic_hash": ""
+  },
+  "content/events/driw-2021.md": {
+    "mtime": 1785277552.4373431,
+    "seen": 1791292567.491976,
+    "ast_hash": "d10f4944d1d9e4cb165286340f0a9de6",
+    "semantic_hash": ""
+  },
+  "content/events/driw-2022.md": {
+    "mtime": 1785277552.435441,
+    "seen": 1791292567.491976,
+    "ast_hash": "d02dd6c0ba349a0449e7e35ae892a764",
+    "semantic_hash": ""
+  },
+  "content/events/driw-2023.md": {
+    "mtime": 1785277552.434839,
+    "seen": 1791292567.491976,
+    "ast_hash": "6051f25799513d1709b3ca32e629fd08",
+    "semantic_hash": ""
+  },
+  "content/events/driw-2024.md": {
+    "mtime": 1785277443.235633,
+    "seen": 1791292567.491977,
+    "ast_hash": "3fe7814debf2af292f554b0c164d6873",
+    "semantic_hash": ""
+  },
+  "content/events/italian-design-day.md": {
+    "mtime": 1785277552.4386017,
+    "seen": 1791292567.491977,
+    "ast_hash": "528ce892835aaf4b063b6f08629d86f4",
+    "semantic_hash": ""
+  },
+  "content/events/noite-europeia-dos-investigadores.md": {
+    "mtime": 1785277571.7432556,
+    "seen": 1791292567.491977,
+    "ast_hash": "87d7001f9f317fdc10e52c6e8d8c65a9",
+    "semantic_hash": ""
+  },
+  "content/events/pixelframes-2027.md": {
+    "mtime": 1786029553.7892494,
+    "seen": 1791292567.491978,
+    "ast_hash": "08fac690140566526199d82918a3b0e5",
+    "semantic_hash": ""
+  },
+  "content/events/workshop-de-inteligencia-artificial.md": {
+    "mtime": 1785277657.632242,
+    "seen": 1791292567.491978,
+    "ast_hash": "f6cd6c9404f0c2ab9f3843e302d69e14",
+    "semantic_hash": ""
+  },
+  "content/opportunities.md": {
+    "mtime": 1785261701.203675,
+    "seen": 1791292567.491978,
+    "ast_hash": "f25bf65e1d7be6d90c582347f497893e",
+    "semantic_hash": ""
+  },
+  "content/people/_index.md": {
+    "mtime": 1785261701.205309,
+    "seen": 1791292567.4919791,
+    "ast_hash": "f665adef4f6cd2ce4ce66236c9809ae3",
+    "semantic_hash": ""
+  },
+  "content/projects/_index.md": {
+    "mtime": 1785261701.2054737,
+    "seen": 1791292567.4919791,
+    "ast_hash": "40b4a2435d9bf180b05ba3cc224596b9",
+    "semantic_hash": ""
+  },
+  "content/publications/_index.md": {
+    "mtime": 1785261701.205838,
+    "seen": 1791292567.4919791,
+    "ast_hash": "65f2ff99655a22b80960c60133a2f1ec",
+    "semantic_hash": ""
+  },
+  "content/research/_index.md": {
+    "mtime": 1785261701.2050898,
+    "seen": 1791292567.49198,
+    "ast_hash": "4b3b296ee9d5c1f19cb702ec604eb658",
+    "semantic_hash": ""
+  },
+  "content/researchers.md": {
+    "mtime": 1786029561.9153156,
+    "seen": 1791292567.49198,
+    "ast_hash": "daa8085e14c1776bdbe8629ae4d23588",
+    "semantic_hash": ""
+  },
+  "pixelframes/content/_index.md": {
+    "mtime": 1791292555.253602,
+    "seen": 1791292567.491981,
+    "ast_hash": "19d99f7ed8f1b19d928bc68dee13de4e",
+    "semantic_hash": ""
+  },
+  "pixelframes/data/pixelframe.yaml": {
+    "mtime": 1791285960.1056557,
+    "seen": 1791292567.491981,
+    "ast_hash": "36c3774ab271334b63dc3cadfb78fee4",
+    "semantic_hash": ""
+  },
+  "pixelframes/layouts/baseof.html": {
+    "mtime": 1791291948.5556164,
+    "seen": 1791292567.491981,
+    "ast_hash": "dad69af447b29a14813ec0339aa4498b",
+    "semantic_hash": ""
+  },
+  "pixelframes/layouts/home.html": {
+    "mtime": 1791291957.9650345,
+    "seen": 1791292567.491982,
+    "ast_hash": "0bda7fcd116d029254e2b285f54d61e1",
+    "semantic_hash": ""
+  },
+  "pixelframes/layouts/partials/sections-bottom.html": {
+    "mtime": 1791292289.8443465,
+    "seen": 1791292567.491982,
+    "ast_hash": "3687e1a8999026a65a13ae65c316a557",
+    "semantic_hash": ""
+  },
+  "pixelframes/layouts/partials/sections-top.html": {
+    "mtime": 1791292565.973275,
+    "seen": 1791292567.491982,
+    "ast_hash": "93f3dfc29e0d7e29257bbcc76fb55a32",
+    "semantic_hash": ""
+  },
+  "pixelframes/layouts/partials/site-footer.html": {
+    "mtime": 1791291948.5607677,
+    "seen": 1791292567.4919832,
+    "ast_hash": "c39229d2d9c290f3dc4f06c40e8c36ae",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/404.html": {
+    "mtime": 1785261565.587192,
+    "seen": 1791292567.4919832,
+    "ast_hash": "74a9ff8f1795dbb9328e48f519fd22aa",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/_default/baseof.html": {
+    "mtime": 1786029553.791072,
+    "seen": 1791292567.491984,
+    "ast_hash": "3f52658d013914817d10040587df14d6",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/_default/list.html": {
+    "mtime": 1785261565.584062,
+    "seen": 1791292567.491984,
+    "ast_hash": "3128b7cc00f700fb82687de30eda7a07",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/_default/single.html": {
+    "mtime": 1785261565.584248,
+    "seen": 1791292567.491984,
+    "ast_hash": "bb8652ad5c9674335cc081376a3ff3a5",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/alias.html": {
+    "mtime": 1786029561.9163556,
+    "seen": 1791292567.4919848,
+    "ast_hash": "6ca7c14a044af13bb3dd48aaff18cef3",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/events/list.html": {
+    "mtime": 1785261565.5868502,
+    "seen": 1791292567.4919848,
+    "ast_hash": "6b219ba1c5f83e716c52e4f3b6f4557a",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/events/single.html": {
+    "mtime": 1785277443.238126,
+    "seen": 1791292567.4919848,
+    "ast_hash": "4e2f5051d41fd325df2cd826b8c8d255",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/home.html": {
+    "mtime": 1785278307.891506,
+    "seen": 1791292567.491986,
+    "ast_hash": "87e8201ca58e69421eb7927650d42ed9",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/event-cell.html": {
+    "mtime": 1785277443.237702,
+    "seen": 1791292567.491986,
+    "ast_hash": "846ea783321bccafe9d2fa725c2f829a",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/filter-bar.html": {
+    "mtime": 1785261864.110129,
+    "seen": 1791292567.491986,
+    "ast_hash": "81c961e836ef43f2d1107b0ce41e9c2c",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/footer.html": {
+    "mtime": 1786029561.9165792,
+    "seen": 1791292567.491987,
+    "ast_hash": "7fd8fa4de1460579df4a7932b1bf57ef",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/header.html": {
+    "mtime": 1785278307.8908854,
+    "seen": 1791292567.491987,
+    "ast_hash": "79741becec70b950a327bbf602d86414",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/json-ld.html": {
+    "mtime": 1786089835.9126353,
+    "seen": 1791292567.491987,
+    "ast_hash": "622c468daa1e0d3ac21ec438eeb9feda",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/meta-list.html": {
+    "mtime": 1785262018.5325966,
+    "seen": 1791292567.491988,
+    "ast_hash": "f3e7e3ea6f9895ae95d2303b7b206abe",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/nav.html": {
+    "mtime": 1786029561.9167469,
+    "seen": 1791292567.491988,
+    "ast_hash": "3cba31b3643f0c755011a8233176ec22",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/person-cell.html": {
+    "mtime": 1786089821.0825589,
+    "seen": 1791292567.491989,
+    "ast_hash": "41ef470e1f5da757c795d7563175e2c9",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/project-cell.html": {
+    "mtime": 1785262018.532269,
+    "seen": 1791292567.491989,
+    "ast_hash": "aa7fbd1a6a4a276bc807a824abf0b2ea",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/partials/publication-item.html": {
+    "mtime": 1785261421.7110698,
+    "seen": 1791292567.49199,
+    "ast_hash": "648d2baecd85dc1051e03abc42551835",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/people/list.html": {
+    "mtime": 1785261902.3136058,
+    "seen": 1791292567.49199,
+    "ast_hash": "e93d6212796034ab022d90c8922752c4",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/people/single.html": {
+    "mtime": 1786089821.0822551,
+    "seen": 1791292567.49199,
+    "ast_hash": "d48de87a5c0870a5f476d3f0d17d1255",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/projects/list.html": {
+    "mtime": 1785261902.3105245,
+    "seen": 1791292567.491991,
+    "ast_hash": "5990ef5a17897c757d4b87bf16d620aa",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/projects/single.html": {
+    "mtime": 1785262018.5329223,
+    "seen": 1791292567.491991,
+    "ast_hash": "1ac930a0a590cf0b378275af1e7ed7ee",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/publications/list.html": {
+    "mtime": 1785262288.3681598,
+    "seen": 1791292567.491991,
+    "ast_hash": "0b37e20588cd88b9372975851db719d1",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/research/list.html": {
+    "mtime": 1785262018.533465,
+    "seen": 1791292567.491992,
+    "ast_hash": "6dc58b27d48ffd377830bf2950388e40",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/research/single.html": {
+    "mtime": 1785262018.533723,
+    "seen": 1791292567.491992,
+    "ast_hash": "66560f62574ffbe1f7c08d10e4af27c9",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/robots.txt": {
+    "mtime": 1785262219.8606699,
+    "seen": 1791292567.491992,
+    "ast_hash": "ec8091b2ccc8fa178c87db3e3e40a7f5",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/layouts/shortcodes/portal.html": {
+    "mtime": 1786029561.9173114,
+    "seen": 1791292567.4919932,
+    "ast_hash": "7cecea247899e2f0384725652ceb23d4",
+    "semantic_hash": ""
+  },
+  "assets/img/events/congresso-escravaturas-de-ontem-e-de-hoje.jpg": {
+    "mtime": 1785277326.059754,
+    "seen": 1791292567.4919932,
+    "ast_hash": "dd2efe8daaed60e8fa450b989634535d",
+    "semantic_hash": ""
+  },
+  "assets/img/events/driw-2021.png": {
+    "mtime": 1785277311.5343778,
+    "seen": 1791292567.4919932,
+    "ast_hash": "f1fbe11cd72143f562c63b4fd32a8037",
+    "semantic_hash": ""
+  },
+  "assets/img/events/driw-2022.jpg": {
+    "mtime": 1785277311.4238892,
+    "seen": 1791292567.4919941,
+    "ast_hash": "7a5b80696b99c11f3248eaf7b0bedd48",
+    "semantic_hash": ""
+  },
+  "assets/img/events/driw-2023.jpg": {
+    "mtime": 1785277311.259027,
+    "seen": 1791292567.4919941,
+    "ast_hash": "10fc0247475052e6a1e33fe07cdb157e",
+    "semantic_hash": ""
+  },
+  "assets/img/events/driw-2024.jpg": {
+    "mtime": 1785277311.0565228,
+    "seen": 1791292567.4919949,
+    "ast_hash": "6f88c48fa8142263148b5786eb74c401",
+    "semantic_hash": ""
+  },
+  "assets/img/events/italian-design-day.jpg": {
+    "mtime": 1785277312.5458739,
+    "seen": 1791292567.4919949,
+    "ast_hash": "db40592a39be97facbfb9a8bba2ac714",
+    "semantic_hash": ""
+  },
+  "assets/img/events/noite-europeia-dos-investigadores.jpg": {
+    "mtime": 1785277312.4085999,
+    "seen": 1791292567.4919949,
+    "ast_hash": "8f8c594f0904586f8b350d6401dd26e3",
+    "semantic_hash": ""
+  },
+  "assets/img/events/workshop-de-inteligencia-artificial.jpg": {
+    "mtime": 1785277312.2154927,
+    "seen": 1791292567.4919958,
+    "ast_hash": "d70735c55c6094c3cc6f9dd5847f1694",
+    "semantic_hash": ""
+  },
+  "assets/img/people/alexandra-fidalgo.png": {
+    "mtime": 1786090134.2630806,
+    "seen": 1791292567.4919958,
+    "ast_hash": "127148568352a73dd57f9c194811de5f",
+    "semantic_hash": ""
+  },
+  "assets/img/people/alexandre-monteiro.jpg": {
+    "mtime": 1786090134.2638552,
+    "seen": 1791292567.491997,
+    "ast_hash": "421b999a36f7d2e5ddb67d4682edf99e",
+    "semantic_hash": ""
+  },
+  "assets/img/people/amadeu-martins.jpg": {
+    "mtime": 1786090134.2643895,
+    "seen": 1791292567.491997,
+    "ast_hash": "91a36b8df17915e371b1b3e26ac695c1",
+    "semantic_hash": ""
+  },
+  "assets/img/people/ana-gloria-neves.jpg": {
+    "mtime": 1786090134.2645402,
+    "seen": 1791292567.491998,
+    "ast_hash": "b1e7692c78ac00513c40c24428a52d2a",
+    "semantic_hash": ""
+  },
+  "assets/img/people/ana-marques.png": {
+    "mtime": 1786090134.2647676,
+    "seen": 1791292567.491998,
+    "ast_hash": "2ba667901f00d9eacfccb7a7b5b5e49d",
+    "semantic_hash": ""
+  },
+  "assets/img/people/ana-nolasco.jpg": {
+    "mtime": 1786090134.2651274,
+    "seen": 1791292567.491998,
+    "ast_hash": "f877f8f90a37ad48a8fcc73413933e21",
+    "semantic_hash": ""
+  },
+  "assets/img/people/andre-sabino.png": {
+    "mtime": 1786090134.265222,
+    "seen": 1791292567.491999,
+    "ast_hash": "5a1aa2238454a891d630b0a2717d3ceb",
+    "semantic_hash": ""
+  },
+  "assets/img/people/anna-boechat.png": {
+    "mtime": 1786090134.2653291,
+    "seen": 1791292567.491999,
+    "ast_hash": "3c6d71a7f71cae131f78960f5cb52fc0",
+    "semantic_hash": ""
+  },
+  "assets/img/people/antonio-gama.jpg": {
+    "mtime": 1786090134.2655308,
+    "seen": 1791292567.491999,
+    "ast_hash": "e60d0e31a5295f47692c9719f6558d5b",
+    "semantic_hash": ""
+  },
+  "assets/img/people/antonio-gorgel.jpg": {
+    "mtime": 1786090134.2656546,
+    "seen": 1791292567.492,
+    "ast_hash": "f03cf1c7217b627b5dbe906c95f79340",
+    "semantic_hash": ""
+  },
+  "assets/img/people/antonio-mendes.jpg": {
+    "mtime": 1786090134.2658544,
+    "seen": 1791292567.492,
+    "ast_hash": "b5e013112bc2b360cca27d202997c3a1",
+    "semantic_hash": ""
+  },
+  "assets/img/people/bruno-nobre.png": {
+    "mtime": 1786090134.2663226,
+    "seen": 1791292567.492001,
+    "ast_hash": "c57462c8d92e4e7168132c4cba45ff74",
+    "semantic_hash": ""
+  },
+  "assets/img/people/camila-jordao.png": {
+    "mtime": 1786090134.2663922,
+    "seen": 1791292567.492001,
+    "ast_hash": "16cc99b82aaca77a94d0cbb6e6524ec7",
+    "semantic_hash": ""
+  },
+  "assets/img/people/carlos-duarte.jpg": {
+    "mtime": 1786090134.2664895,
+    "seen": 1791292567.492001,
+    "ast_hash": "d39be9c0f79685a338d8740427fa8443",
+    "semantic_hash": ""
+  },
+  "assets/img/people/carolina-tamen.png": {
+    "mtime": 1786090134.2678068,
+    "seen": 1791292567.492002,
+    "ast_hash": "516d0806fc30392789a2a89a0c60fc8c",
+    "semantic_hash": ""
+  },
+  "assets/img/people/catia-peres.jpg": {
+    "mtime": 1786090134.2683253,
+    "seen": 1791292567.492002,
+    "ast_hash": "72a8f1e0460c7e601b41bf7a14939449",
+    "semantic_hash": ""
+  },
+  "assets/img/people/celia-reis.png": {
+    "mtime": 1786090134.268475,
+    "seen": 1791292567.492002,
+    "ast_hash": "3cb6dad526821f23a1f1cd311c11c4db",
+    "semantic_hash": ""
+  },
+  "assets/img/people/cesar-nero.png": {
+    "mtime": 1786090134.2685544,
+    "seen": 1791292567.492003,
+    "ast_hash": "5d8b06d9e9d98f9df1eee2b208cd8ac2",
+    "semantic_hash": ""
+  },
+  "assets/img/people/claudia-sevivas.png": {
+    "mtime": 1786090134.268879,
+    "seen": 1791292567.492003,
+    "ast_hash": "4fb3f1908f6af6595c60eeab546920f9",
+    "semantic_hash": ""
+  },
+  "assets/img/people/cristiano-roussado.jpg": {
+    "mtime": 1786090134.270435,
+    "seen": 1791292567.4920042,
+    "ast_hash": "5f4be1569690f2cf05a6a199d5aba6d0",
+    "semantic_hash": ""
+  },
+  "assets/img/people/cristina-pinheiro.png": {
+    "mtime": 1786090134.2709112,
+    "seen": 1791292567.4920042,
+    "ast_hash": "473fad66e1f8cbafb18bb8f5678dfe0c",
+    "semantic_hash": ""
+  },
+  "assets/img/people/davide-gambera.jpg": {
+    "mtime": 1786090134.271734,
+    "seen": 1791292567.4920042,
+    "ast_hash": "9cc245b4c5b55f61feec08a7b90e1690",
+    "semantic_hash": ""
+  },
+  "assets/img/people/davide-parrilli.png": {
+    "mtime": 1786090134.2719479,
+    "seen": 1791292567.492005,
+    "ast_hash": "b231998270e1869196d279043044bb86",
+    "semantic_hash": ""
+  },
+  "assets/img/people/diamantino-abreu.jpg": {
+    "mtime": 1786090134.2721431,
+    "seen": 1791292567.492005,
+    "ast_hash": "7084ad10433965765f4aa977d5ac6cf9",
+    "semantic_hash": ""
+  },
+  "assets/img/people/eduardo-goncalves.jpg": {
+    "mtime": 1786090134.2740982,
+    "seen": 1791292567.492005,
+    "ast_hash": "9b69793ae96739a415d3b171cb69136f",
+    "semantic_hash": ""
+  },
+  "assets/img/people/elmano-ricarte.png": {
+    "mtime": 1786090134.2750027,
+    "seen": 1791292567.4920058,
+    "ast_hash": "131d7f95d338576190d87ab2777d12c4",
+    "semantic_hash": ""
+  },
+  "assets/img/people/emilia-duarte.png": {
+    "mtime": 1786090134.2755146,
+    "seen": 1791292567.4920058,
+    "ast_hash": "6a10e5326a518a06710f0d8cf068f374",
+    "semantic_hash": ""
+  },
+  "assets/img/people/eulerson-rodrigues.png": {
+    "mtime": 1786090134.2756479,
+    "seen": 1791292567.4920058,
+    "ast_hash": "cadc6505ad88ab197b7f3197ac36e217",
+    "semantic_hash": ""
+  },
+  "assets/img/people/fernando-marson.png": {
+    "mtime": 1786090134.2757864,
+    "seen": 1791292567.492007,
+    "ast_hash": "6fa385e7f9bc9f5a4d46d4325d4252f9",
+    "semantic_hash": ""
+  },
+  "assets/img/people/fernando-martins.jpg": {
+    "mtime": 1786090134.2760255,
+    "seen": 1791292567.492007,
+    "ast_hash": "f61aba08bd847a9f8a943ec0084851de",
+    "semantic_hash": ""
+  },
+  "assets/img/people/fernando-mendes.jpg": {
+    "mtime": 1786090134.2761567,
+    "seen": 1791292567.492007,
+    "ast_hash": "0bb48dfafd7592198607a22c3868bd73",
+    "semantic_hash": ""
+  },
+  "assets/img/people/fernando-oliveira.jpg": {
+    "mtime": 1786090134.2763417,
+    "seen": 1791292567.492008,
+    "ast_hash": "09cfa832933a09b59d068044ab30c858",
+    "semantic_hash": ""
+  },
+  "assets/img/people/filipa-alves.jpg": {
+    "mtime": 1786090134.276537,
+    "seen": 1791292567.492008,
+    "ast_hash": "48a0dc7c3703d68caad0983d891fdd2d",
+    "semantic_hash": ""
+  },
+  "assets/img/people/filipa-oliveira.png": {
+    "mtime": 1786090134.2776022,
+    "seen": 1791292567.492008,
+    "ast_hash": "fc3790b4c6ee24f4f96070bee4809075",
+    "semantic_hash": ""
+  },
+  "assets/img/people/filipe-figueiredo.png": {
+    "mtime": 1786090134.277731,
+    "seen": 1791292567.492009,
+    "ast_hash": "8698cf9dc21e4d5c37ab6322a8d41514",
+    "semantic_hash": ""
+  },
+  "assets/img/people/filipe-rosario.png": {
+    "mtime": 1786090134.2779908,
+    "seen": 1791292567.492009,
+    "ast_hash": "dea7f34fa59991fde5bfe69b8cbf43fa",
+    "semantic_hash": ""
+  },
+  "assets/img/people/flavio-almeida.jpg": {
+    "mtime": 1786090134.2782035,
+    "seen": 1791292567.4920099,
+    "ast_hash": "87ae6dd19fda4ed82ee3bb56c8dbf200",
+    "semantic_hash": ""
+  },
+  "assets/img/people/frederico-caetano.png": {
+    "mtime": 1786090134.278293,
+    "seen": 1791292567.4920099,
+    "ast_hash": "239c1ef635478491b4ed55cd1f7c270f",
+    "semantic_hash": ""
+  },
+  "assets/img/people/frederico-elias.png": {
+    "mtime": 1786090134.2784474,
+    "seen": 1791292567.4920099,
+    "ast_hash": "77655332d5c54386daa27ee74e835781",
+    "semantic_hash": ""
+  },
+  "assets/img/people/gabriel-pestana.jpg": {
+    "mtime": 1786090134.2785642,
+    "seen": 1791292567.492011,
+    "ast_hash": "55b6679ba7d5e8ecdf8a88f9e90d0b37",
+    "semantic_hash": ""
+  },
+  "assets/img/people/georg-dutschke.jpg": {
+    "mtime": 1786090134.2786999,
+    "seen": 1791292567.492011,
+    "ast_hash": "9140e61b0ac27c25ba4141a4de706a8f",
+    "semantic_hash": ""
+  },
+  "assets/img/people/goncalo-figueiredo.png": {
+    "mtime": 1786090134.2788024,
+    "seen": 1791292567.492011,
+    "ast_hash": "8289c807aa1d6edc2250b5c301614c21",
+    "semantic_hash": ""
+  },
+  "assets/img/people/hande-ayanoglu.jpg": {
+    "mtime": 1786090134.2789693,
+    "seen": 1791292567.492012,
+    "ast_hash": "768e0ba29cbf07e9733ff9676051d551",
+    "semantic_hash": ""
+  },
+  "assets/img/people/helder-ferreira.png": {
+    "mtime": 1786090134.2796788,
+    "seen": 1791292567.492012,
+    "ast_hash": "11b33a887ef8afbf48b962b1ba06469f",
+    "semantic_hash": ""
+  },
+  "assets/img/people/hugo-passarinho.png": {
+    "mtime": 1786090134.2802308,
+    "seen": 1791292567.492012,
+    "ast_hash": "276c0bb9e7c447fd18f993e3fdb89cad",
+    "semantic_hash": ""
+  },
+  "assets/img/people/isabel-farinha.jpg": {
+    "mtime": 1786090134.280472,
+    "seen": 1791292567.492013,
+    "ast_hash": "24f4450efa4c20a3c441661e8bcbbf73",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joana-carmo-dias.jpg": {
+    "mtime": 1786090134.280631,
+    "seen": 1791292567.492013,
+    "ast_hash": "9346945403eae6bf34e20c51273bcc4d",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joana-ramalho.jpg": {
+    "mtime": 1786090134.2808232,
+    "seen": 1791292567.492013,
+    "ast_hash": "71d064bfa135ce055419dac112be6b5a",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joao-batalheiro-ferreira.jpg": {
+    "mtime": 1786090134.28096,
+    "seen": 1791292567.4920142,
+    "ast_hash": "655fc73eacae0c437f14ca1fd40846de",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joao-bernarda.jpg": {
+    "mtime": 1786090134.2810655,
+    "seen": 1791292567.4920142,
+    "ast_hash": "6dd1e6f5a66020ac0f8e173fa85dccb0",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joao-dias.png": {
+    "mtime": 1786090134.2811716,
+    "seen": 1791292567.4920142,
+    "ast_hash": "994f6e09a100cf4e1a6649917553ecdb",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joao-flecha.png": {
+    "mtime": 1786090134.2820635,
+    "seen": 1791292567.4920151,
+    "ast_hash": "cee798ee52f6a0752ac85bfb841192d5",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joao-manuel-boavida.jpg": {
+    "mtime": 1786090134.282318,
+    "seen": 1791292567.4920151,
+    "ast_hash": "2a66b72a70bb5885acbffd1feb8ed2e4",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joao-palla.png": {
+    "mtime": 1786090134.2825124,
+    "seen": 1791292567.492016,
+    "ast_hash": "8defab09879b051c19270e4345810900",
+    "semantic_hash": ""
+  },
+  "assets/img/people/joaquim-casaca.jpg": {
+    "mtime": 1786090134.282781,
+    "seen": 1791292567.492016,
+    "ast_hash": "00e2fef31720d38596c26f23b601aa25",
+    "semantic_hash": ""
+  },
+  "assets/img/people/jose-graca.png": {
+    "mtime": 1786090134.282881,
+    "seen": 1791292567.492016,
+    "ast_hash": "7b49636837928cd2d4d902a181fc448d",
+    "semantic_hash": ""
+  },
+  "assets/img/people/jose-travanca-lopes.png": {
+    "mtime": 1786090134.2829869,
+    "seen": 1791292567.4920168,
+    "ast_hash": "8af7e0c80c2d7d0a05217d0ff0d378b1",
+    "semantic_hash": ""
+  },
+  "assets/img/people/juliana-duque.png": {
+    "mtime": 1786090134.2831337,
+    "seen": 1791292567.4920168,
+    "ast_hash": "a885b5197ef777e4010794fe0f42e743",
+    "semantic_hash": ""
+  },
+  "assets/img/people/lara-reis.jpg": {
+    "mtime": 1786090134.2836382,
+    "seen": 1791292567.4920168,
+    "ast_hash": "3bb0ec5784e3961edd062ab16eaa271a",
+    "semantic_hash": ""
+  },
+  "assets/img/people/luis-ricardo-santos.png": {
+    "mtime": 1786090134.2854855,
+    "seen": 1791292567.492018,
+    "ast_hash": "5f2facbcd810553aae118934738cd95b",
+    "semantic_hash": ""
+  },
+  "assets/img/people/madalena-miranda.png": {
+    "mtime": 1786090134.2906973,
+    "seen": 1791292567.492018,
+    "ast_hash": "3b37b4d9f35d93c26e9db982301027a2",
+    "semantic_hash": ""
+  },
+  "assets/img/people/mafalda-nogueira.jpg": {
+    "mtime": 1786090134.2915447,
+    "seen": 1791292567.492018,
+    "ast_hash": "c34333ccc59d17ba01717177899ecb52",
+    "semantic_hash": ""
+  },
+  "assets/img/people/maiara-daltoe.png": {
+    "mtime": 1786090134.2917523,
+    "seen": 1791292567.492019,
+    "ast_hash": "c89325c9d961769923e7282b0efa5c39",
+    "semantic_hash": ""
+  },
+  "assets/img/people/marc-scholten.png": {
+    "mtime": 1786090134.2918842,
+    "seen": 1791292567.492019,
+    "ast_hash": "1e8dfc6ba394e4ddba7dd310030dde65",
+    "semantic_hash": ""
+  },
+  "assets/img/people/maria-bernardino.png": {
+    "mtime": 1786090134.2920337,
+    "seen": 1791292567.49202,
+    "ast_hash": "218c8809cf1ec81c945bbcae9add5194",
+    "semantic_hash": ""
+  },
+  "assets/img/people/maria-cadarso.jpg": {
+    "mtime": 1786090134.2921305,
+    "seen": 1791292567.49202,
+    "ast_hash": "c99d6e81cce9f803d70e012af3bdf505",
+    "semantic_hash": ""
+  },
+  "assets/img/people/maria-de-sousa-macedo-vasconcelos.jpg": {
+    "mtime": 1786090134.2923553,
+    "seen": 1791292567.49202,
+    "ast_hash": "79bf873848b7cabd08bd782b80a5f61c",
+    "semantic_hash": ""
+  },
+  "assets/img/people/maria-isabel-nunes-da-cruz.jpg": {
+    "mtime": 1786090134.2925565,
+    "seen": 1791292567.492021,
+    "ast_hash": "a060e4e6ffb63be42eb415169f510615",
+    "semantic_hash": ""
+  },
+  "assets/img/people/miguel-boavida.png": {
+    "mtime": 1786090134.2926626,
+    "seen": 1791292567.492021,
+    "ast_hash": "bc27f8490cc67692d3aaa7d769af4734",
+    "semantic_hash": ""
+  },
+  "assets/img/people/milton-cappelletti.png": {
+    "mtime": 1786090134.294843,
+    "seen": 1791292567.492021,
+    "ast_hash": "e1cdb1059f1b640dd912507de3722ca0",
+    "semantic_hash": ""
+  },
+  "assets/img/people/monica-lameiro.png": {
+    "mtime": 1786090134.2950952,
+    "seen": 1791292567.492022,
+    "ast_hash": "764a60b7c7d97f558c0a3320f0bcd266",
+    "semantic_hash": ""
+  },
+  "assets/img/people/nuno-sa-leal.png": {
+    "mtime": 1786090134.2954133,
+    "seen": 1791292567.492022,
+    "ast_hash": "17176f4bc17ee9d09d940de2bd116381",
+    "semantic_hash": ""
+  },
+  "assets/img/people/nuno-saldanha.png": {
+    "mtime": 1786090134.2956297,
+    "seen": 1791292567.492022,
+    "ast_hash": "c645d6007b097c00300aa156ad7d097b",
+    "semantic_hash": ""
+  },
+  "assets/img/people/octavio-alcantara.jpg": {
+    "mtime": 1786090134.296549,
+    "seen": 1791292567.492023,
+    "ast_hash": "6558bfa00580a4407f35bfb588d7c752",
+    "semantic_hash": ""
+  },
+  "assets/img/people/pamela-teubig.png": {
+    "mtime": 1786090134.2968574,
+    "seen": 1791292567.492023,
+    "ast_hash": "2313ccd6d7d47212cf3396f3fc83dfd9",
+    "semantic_hash": ""
+  },
+  "assets/img/people/patricia-oliveira.png": {
+    "mtime": 1786090134.2975235,
+    "seen": 1791292567.492024,
+    "ast_hash": "0672515807a9d8419c6bfc272a0f6d73",
+    "semantic_hash": ""
+  },
+  "assets/img/people/patricia-silveira.png": {
+    "mtime": 1786090134.2978399,
+    "seen": 1791292567.492024,
+    "ast_hash": "b8bf4daadabb30aa7c0fd2eb40f03c24",
+    "semantic_hash": ""
+  },
+  "assets/img/people/paula-neves.jpg": {
+    "mtime": 1786090134.2980082,
+    "seen": 1791292567.492024,
+    "ast_hash": "0d991d910ceb7817334a11d909056eb4",
+    "semantic_hash": ""
+  },
+  "assets/img/people/paulo-andrade.jpg": {
+    "mtime": 1786090134.298156,
+    "seen": 1791292567.4920251,
+    "ast_hash": "56736213a6856179d084c636f3b5d932",
+    "semantic_hash": ""
+  },
+  "assets/img/people/pedro-costa.jpg": {
+    "mtime": 1786090134.298319,
+    "seen": 1791292567.4920251,
+    "ast_hash": "cc449168003d6e375b070fe5baf8b5b8",
+    "semantic_hash": ""
+  },
+  "assets/img/people/pedro-oliveira.png": {
+    "mtime": 1786090134.2984161,
+    "seen": 1791292567.4920251,
+    "ast_hash": "539c80c0639b90c94a4886a341c78e29",
+    "semantic_hash": ""
+  },
+  "assets/img/people/pedro-teixeira.jpg": {
+    "mtime": 1786090134.2995512,
+    "seen": 1791292567.492026,
+    "ast_hash": "3ae9c9fe1ea0d3b69606e57877fe4a16",
+    "semantic_hash": ""
+  },
+  "assets/img/people/raquel-antunes.png": {
+    "mtime": 1786090134.2997794,
+    "seen": 1791292567.492026,
+    "ast_hash": "b5c022846e90256f425127db3bf1e2d0",
+    "semantic_hash": ""
+  },
+  "assets/img/people/raquel-lima.png": {
+    "mtime": 1786090134.2999942,
+    "seen": 1791292567.492026,
+    "ast_hash": "56f122003ef9095341d498cc48acab12",
+    "semantic_hash": ""
+  },
+  "assets/img/people/ricardo-mena.png": {
+    "mtime": 1786090134.3001578,
+    "seen": 1791292567.4920268,
+    "ast_hash": "f31dba00212d2433f70c0fd1c73596d1",
+    "semantic_hash": ""
+  },
+  "assets/img/people/rita-mourao.png": {
+    "mtime": 1786090134.3005905,
+    "seen": 1791292567.4920268,
+    "ast_hash": "cc5f3c0e818fad3900adfd4ebb54e491",
+    "semantic_hash": ""
+  },
+  "assets/img/people/rodolpho-tsvetcoff.jpg": {
+    "mtime": 1786090134.3018777,
+    "seen": 1791292567.4920268,
+    "ast_hash": "31dfd2dc4580d12454308cdb535063f1",
+    "semantic_hash": ""
+  },
+  "assets/img/people/rodrigo-morais.png": {
+    "mtime": 1786090134.3020978,
+    "seen": 1791292567.492028,
+    "ast_hash": "d6e33836f0e2fe9c69fa18b2a2e571fe",
+    "semantic_hash": ""
+  },
+  "assets/img/people/rui-cruz.png": {
+    "mtime": 1786090134.302233,
+    "seen": 1791292567.492029,
+    "ast_hash": "7002f9cfae355c2afabc952bfbcaf382",
+    "semantic_hash": ""
+  },
+  "assets/img/people/rui-gaio.jpg": {
+    "mtime": 1786090134.3024936,
+    "seen": 1791292567.492029,
+    "ast_hash": "2d0e5d6e7fc0d2a59f65b7029cf9ed4f",
+    "semantic_hash": ""
+  },
+  "assets/img/people/rui-patricio.png": {
+    "mtime": 1786090134.3028245,
+    "seen": 1791292567.49203,
+    "ast_hash": "f660715cfa16d8e37722b23df6cdc3d0",
+    "semantic_hash": ""
+  },
+  "assets/img/people/samuel-rodeia.png": {
+    "mtime": 1786090134.3029234,
+    "seen": 1791292567.49203,
+    "ast_hash": "e79dd7acc418d7a2dfda68ee6e7b9360",
+    "semantic_hash": ""
+  },
+  "assets/img/people/sandra-antunes.jpg": {
+    "mtime": 1786090134.3030872,
+    "seen": 1791292567.49203,
+    "ast_hash": "fec594e6662782faaa3ff568e6cce4f2",
+    "semantic_hash": ""
+  },
+  "assets/img/people/sandra-gomes.jpg": {
+    "mtime": 1786090134.303445,
+    "seen": 1791292567.4920309,
+    "ast_hash": "c9798a0e48f677fde0419533e621cdf1",
+    "semantic_hash": ""
+  },
+  "assets/img/people/sara-gancho.jpg": {
+    "mtime": 1786090134.3036854,
+    "seen": 1791292567.4920309,
+    "ast_hash": "7bf4373a3c2fc08cb41d6be809be1683",
+    "semantic_hash": ""
+  },
+  "assets/img/people/sara-patricia-martins-gancho.jpg": {
+    "mtime": 1786090134.303926,
+    "seen": 1791292567.4920309,
+    "ast_hash": "7bf4373a3c2fc08cb41d6be809be1683",
+    "semantic_hash": ""
+  },
+  "assets/img/people/sergio-vinhas-da-silva.png": {
+    "mtime": 1786090134.3041515,
+    "seen": 1791292567.492032,
+    "ast_hash": "9b03f0d1bf3ec2d7d0899b36bba613bf",
+    "semantic_hash": ""
+  },
+  "assets/img/people/silvia-rosado.jpg": {
+    "mtime": 1786090134.3043113,
+    "seen": 1791292567.492032,
+    "ast_hash": "fbc70443459e1eda3db596f84d47c2fc",
+    "semantic_hash": ""
+  },
+  "assets/img/people/sofia-ponte.png": {
+    "mtime": 1786090134.3044305,
+    "seen": 1791292567.492032,
+    "ast_hash": "d0a8d98314a38bb5e4cb47fa25a84203",
+    "semantic_hash": ""
+  },
+  "assets/img/people/susana-cardal.png": {
+    "mtime": 1786090134.3051257,
+    "seen": 1791292567.492033,
+    "ast_hash": "ade89b402487dd3991cf2ae0802df1ee",
+    "semantic_hash": ""
+  },
+  "assets/img/people/susana-pereira.jpg": {
+    "mtime": 1786090134.3052928,
+    "seen": 1791292567.492033,
+    "ast_hash": "ef14e373ea20eb16e0e5c2f73a8b7f0c",
+    "semantic_hash": ""
+  },
+  "assets/img/people/thomas-behrens.jpg": {
+    "mtime": 1786090134.3055522,
+    "seen": 1791292567.492033,
+    "ast_hash": "4139dc8347b991c9232d991cf50004f2",
+    "semantic_hash": ""
+  },
+  "assets/img/people/vasco-milne.png": {
+    "mtime": 1786090134.3059049,
+    "seen": 1791292567.492034,
+    "ast_hash": "ff20095db7b43dfc7736fd52b09dbf44",
+    "semantic_hash": ""
+  },
+  "assets/img/people/veronica-silva.png": {
+    "mtime": 1786090134.3112273,
+    "seen": 1791292567.492034,
+    "ast_hash": "ad36572c913686d8c0ce9049afc8a2fa",
+    "semantic_hash": ""
+  },
+  "assets/img/people/yannara-negre.png": {
+    "mtime": 1786090134.312042,
+    "seen": 1791292567.4920352,
+    "ast_hash": "4b70475c76e6dd056d5cb382d522035b",
+    "semantic_hash": ""
+  },
+  "pixelframes/assets/img/capa-principal.png": {
+    "mtime": 1791284684.58948,
+    "seen": 1791292567.4920352,
+    "ast_hash": "175bbfc0de9841e34c0b88cb524e4647",
+    "semantic_hash": ""
+  },
+  "pixelframes/assets/img/oriente-green-campus.jpeg": {
+    "mtime": 1791284684.590411,
+    "seen": 1791292567.4920352,
+    "ast_hash": "0e3c0390516e7dd6db1e09016c728c17",
+    "semantic_hash": ""
+  },
+  "pixelframes/assets/img/pixelframe-footer-logo.png": {
+    "mtime": 1791284684.591857,
+    "seen": 1791292567.492036,
+    "ast_hash": "f688691c5bfb12d1771ae446e2bd9c68",
+    "semantic_hash": ""
+  },
+  "pixelframes/assets/img/ppr-barra-logos.png": {
+    "mtime": 1791284684.592891,
+    "seen": 1791292567.492036,
+    "ast_hash": "27aafa784be12bf4f93f9d7e2f81ac13",
+    "semantic_hash": ""
+  },
+  "pixelframes/assets/img/unidcom-iade.png": {
+    "mtime": 1791284684.5923579,
+    "seen": 1791292567.492036,
+    "ast_hash": "502faf10c827b18001cba1d55d9af755",
+    "semantic_hash": ""
+  },
+  "pixelframes/resources/_gen/images/img/capa-principal_hu_9bd883f6f8a889bc.webp": {
+    "mtime": 1791292566.3442602,
+    "seen": 1791292567.492037,
+    "ast_hash": "6fe3849e4a36edaa7ea21306f156dff3",
+    "semantic_hash": ""
+  },
+  "themes/unidcom/static/img/unidcom-logo.png": {
+    "mtime": 1786029553.792927,
+    "seen": 1791292567.492037,
+    "ast_hash": "9dc5a0b909306bd6f32ae22519ac63d2",
+    "semantic_hash": ""
+  }
+}
